@@ -1,3 +1,3 @@
 Welcome to the Automata wiki!
-- [docs](/docs)
-- [tutorials](/tutorials)
+- [docs](docs)
+- [tutorials](tutorials)
